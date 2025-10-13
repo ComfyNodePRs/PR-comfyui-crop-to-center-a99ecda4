@@ -1,0 +1,34 @@
+[project]
+name = "comfyui-crop-to-center"
+description = "A custom node that crops images to specified dimensions from a center point with optional offset"
+version = "1.0.0"
+license = {file = "LICENSE"}
+dependencies = [
+    "torch",
+    "numpy",
+    "pillow",
+]
+
+[project.urls]
+Repository = "https://github.com/leewinder/comfyui-crop-to-center"
+#  Used by Comfy Registry https://registry.comfy.org
+Documentation = "https://github.com/leewinder/comfyui-crop-to-center/blob/main/README.md"
+"Bug Tracker" = "https://github.com/leewinder/comfyui-crop-to-center/issues"
+
+[tool.comfy]
+PublisherId = "comfy-lee"
+DisplayName = "Crop To Center"
+Icon = ""
+includes = [] 
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["test"]
+pythonpath = ["src"]
+# Avoid importing the main package during test discovery
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pylint"]

@@ -1,0 +1,12 @@
+---
+description: Project and Structure Overview
+alwaysApply: true
+---
+
+- ComfyUI Custom Node
+    - A custom node for ComfyUI that crops images to specified dimensions from a center point with optional offset, removing equal amounts from all sides
+    - The project is developed in Python
+    - All code required to build the node is contained in src/
+    - All tests to run are contained in test/
+    - Project pro
+
